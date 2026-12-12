@@ -1,6 +1,6 @@
 # GitHub publication review — 2026 season analysis
 
-**Review date:** 12 December 2026. The project has a local Git repository on `main`, but no commit or remote. The earlier staged snapshot has been cleared. The project is a public portfolio target, but its first commit needs a curated code-first file list; do not add the full working folder unchanged.
+**Review date:** 12 December 2026. Published as a public, code-first repository on `main`: https://github.com/Vibe-Coder-Harsh/f1-2026-season-analysis. The full working folder and data-rich local analysis package remain outside the public commit.
 
 ## Candidate source package
 
@@ -26,10 +26,10 @@ The root portfolio folder has a separate six-repository tracker. This file is th
 
 ## Before any commit or push
 
-1. Public visibility is the portfolio target. MIT has been added for original code/documentation only; see LICENSE_SCOPE.md. The license does not apply to third-party materials.
-2. Curate and inspect the first commit file list; no files are staged now. Exclude data-rich reports, BI files, workbooks, dashboards, and binaries until the rights to each are established.
+1. Public visibility is set. MIT is included for original code/documentation only; see LICENSE_SCOPE.md. It does not apply to third-party materials.
+2. Keep the code-first release boundary intact. Add only data-rich artifacts whose public redistribution rights have been reviewed.
 3. Confirm no secrets or unwanted personal information exist in staged files or Git history.
 4. Review clean-clone reproduction, local links, source attributions, and project-specific limitations.
-5. Confirm the desired Git author identity and repository names. Do not overwrite dated forecast snapshots.
+5. Retain dated forecast snapshots as local research records; publish an update only after its files have been reviewed individually.
 
-No remote creation, commit, or push has been made as part of local preparation.
+This public repository contains only the reviewed code-first package. The complete analysis artifacts remain local pending rights review.

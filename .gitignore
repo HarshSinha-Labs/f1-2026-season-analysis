@@ -43,3 +43,15 @@ tmp/
 # local until item-level redistribution rights have been reviewed.
 data/
 outputs/
+CHANGELOG.md
+FINAL_HANDOFF.md
+docs/portfolio/*
+!docs/portfolio/GitHub_Publication_Review.md
+docs/project_management/
+docs/technical/
+forecast_edition_methodology.md
+forecast_methodology.md
+notebooks/
+round1-results.json
+source-register.csv
+validation_report.md
