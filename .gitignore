@@ -1,0 +1,45 @@
+# Public source package defaults
+# Raw API snapshots, cache and high-volume interval telemetry are not committed.
+data/raw/
+data/cache/
+data/processed/*
+!data/processed/race_results_2026.csv
+!data/processed/sprint_results_2026.csv
+!data/processed/driver_standings_snapshot_2026.csv
+!data/processed/constructor_standings_snapshot_2026.csv
+!data/processed/race_winner_backtest_metrics_2026.csv
+outputs/f1_2026_portfolio/f1_2026_analysis.sqlite
+outputs/f1_2026_portfolio/*.inspect.ndjson
+outputs/f1_2026_portfolio/*.png
+outputs/f1_2026_portfolio/qa_full_report/
+outputs/f1_2026_portfolio/qa_exec_summary/
+outputs/f1_2026_portfolio/qa_word_*.pdf
+outputs/f1_2026_portfolio/*qa*.png
+outputs/f1_2026_portfolio/*review*.png
+outputs/f1_2026_portfolio/deck_previews/
+outputs/f1_2026_portfolio/paper-*.png
+outputs/f1_2026_portfolio/workbook_*_preview.png
+.env
+.env.*
+!.env.example
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+node_modules/
+vendor/
+*.sqlite
+*.db
+outputs/f1_2026_portfolio/charts/*.png
+outputs/f1_2026_portfolio/pdfqa*/
+outputs/f1_2026_portfolio/pdfqa2*/
+~$*
+outputs/f1_2026_portfolio/~F1_*.twbr
+
+tmp/
+*.inspect.ndjson
+
+# Public-release default: keep source/derived datasets and data-rich deliverables
+# local until item-level redistribution rights have been reviewed.
+data/
+outputs/
