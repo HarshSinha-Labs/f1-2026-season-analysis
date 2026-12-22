@@ -1,6 +1,6 @@
 # GitHub publication review — 2026 season analysis
 
-**Review date:** 12 December 2026. Published as a public, code-first repository on `main`: https://github.com/Vibe-Coder-Harsh/f1-2026-season-analysis. The full working folder and data-rich local analysis package remain outside the public commit.
+**Review date:** 12 December 2026. Published as a public, code-first repository on `main`: https://github.com/HarshSinha-Labs/f1-2026-season-analysis. The full working folder and data-rich local analysis package remain outside the public commit.
 
 ## Candidate source package
 
@@ -33,3 +33,4 @@ The root portfolio folder has a separate six-repository tracker. This file is th
 5. Retain dated forecast snapshots as local research records; publish an update only after its files have been reviewed individually.
 
 This public repository contains only the reviewed code-first package. The complete analysis artifacts remain local pending rights review.
+
