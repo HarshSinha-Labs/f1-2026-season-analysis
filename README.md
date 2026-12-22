@@ -24,3 +24,8 @@ Descriptive seasonal comparisons do not establish that a regulation caused a per
 ## License and data
 
 MIT applies to original project code and documentation only. Third-party datasets, race statistics, reports, and generated artifacts are excluded; see [license scope](LICENSE_SCOPE.md) and the [publication review](docs/portfolio/GitHub_Publication_Review.md).
+
+## Live interactive dashboard
+
+Open the [interactive dashboard](https://vibe-coder-harsh.github.io/f1-2026-season-analysis/) in a browser. The dashboard includes a visible **Data credits** link with source notes and usage limits.
+
